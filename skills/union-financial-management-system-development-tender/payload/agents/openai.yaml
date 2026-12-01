@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "工会财务信息管理系统开发招投标商机"
+display_name_en: "Union Financial System Development Tender Search"
+short_description: "搜索工会财务信息管理系统开发招中标并标注证据"
+description: "搜索工会财务信息管理系统开发招中标公告，区分开发任务与其他采购并标注依据。"
+default_prompt: "使用 $union-financial-management-system-development-tender 搜索工会财务信息管理系统开发招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天工会财务信息管理系统开发的招标和中标公告，先展示第一页。"
+  - "查广东近30天工会财务信息管理系统开发采购公告，标明开发任务和匹配依据。"
+  - "核验我提供的公告，区分工会财务系统开发、成品采购和其他服务。"
+examples_en:
+  - "Find nationwide tenders and awards for union financial information management system development from the last 30 days, starting with page one."
+  - "Find Guangdong union financial information management system development notices from the last 30 days, with evidence of scope."
+  - "Review my notice and distinguish union financial system development from product procurement and other services."
+interface:
+  display_name: "工会财务信息管理系统开发招投标商机"
+  short_description: "搜索工会财务信息管理系统开发招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $union-financial-management-system-development-tender 搜索工会财务信息管理系统开发招投标商机，默认合并招标和中标首页并保留原文依据。"
